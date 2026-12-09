@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Квартира посуточно в Кореновске — уютная 1-к с ремонтом</title>
+<meta name="description" content="Сдаю квартиру посуточно: чисто, всё необходимое есть, быстрое заселение. Звоните или пишите в WhatsApp.">
+<style>
+  :root {
+    --accent: #c07a3e;
+    --dark: #2b2620;
+    --light: #faf6f0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { background: var(--light); color: var(--dark); line-height: 1.6; }
+
+  /* Шапка */
+  header {
+    position: sticky; top: 0; z-index: 10;
+    background: var(--dark); color: #fff;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 6%;
+  }
+  header .logo { font-weight: 700; font-size: 1.1rem; }
+  header a.call {
+    background: var(--accent); color: #fff; text-decoration: none;
+    padding: 10px 22px; border-radius: 30px; font-weight: 600;
+  }
+
+  /* Первый экран */
+  .hero {
+    min-height: 78vh;
+    background: linear-gradient(rgba(43,38,32,.55), rgba(43,38,32,.55)), url('hero.jpg') center/cover no-repeat;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    text-align: center; color: #fff; padding: 20px;
+  }
+  .hero h1 { font-size: clamp(1.8rem, 4vw, 3rem); max-width: 800px; }
+  .hero p { margin: 16px 0 28px; font-size: 1.15rem; max-width: 640px; }
+  .btn {
+    display: inline-block; background: var(--accent); color: #fff;
+    padding: 14px 34px; border-radius: 30px; text-decoration: none;
+    font-weight: 600; font-size: 1.05rem; transition: transform .2s;
+  }
+  .btn:hover { transform: scale(1.04); }
+  .btn.ghost { background: transparent; border: 2px solid #fff; margin-left: 12px; }
+
+  /* Секции */
+  section { padding: 70px 6%; }
+  h2 { text-align: center; font-size: 1.9rem; margin-bottom: 40px; }
+  .features {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px;
+    max-width: 1100px; margin: 0 auto;
+  }
+  .feature {
+    background: #fff; border-radius: 16px; padding: 28px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.07); text-align: center;
+  }
+  .feature .icon { font-size: 2.2rem; }
+  .feature h3 { margin: 12px 0 8px; font-size: 1.1rem; }
+
+  /* Галерея */
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; max-width: 1100px; margin: 0 auto; }
+  .gallery img { width: 100%; height: 230px; object-fit: cover; border-radius: 12px; }
+
+  /* Цены */
+  .pricing { background: #fff; }
+  .cards { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; max-width: 1000px; margin: 0 auto; }
+  .card {
+    flex: 1 1 260px; max-width: 320px; background: var(--light);
+    border-radius: 16px; padding: 32px; text-align: center;
+    border: 2px solid transparent;
+  }
+  .card.popular { border-color: var(--accent); }
+  .card .price { font-size: 2rem; font-weight: 700; color: var(--accent); margin: 10px 0; }
+  .card ul { list-style: none; margin: 16px 0; }
+  .card li { padding: 6px 0; }
+
+  /* Форма */
+  .booking { background: var(--dark); color: #fff; }
+  .booking form { max-width: 560px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+  .booking input, .booking textarea {
+    padding: 14px; border: none; border-radius: 10px; font-size: 1rem;
+  }
+  .booking button {
+    background: var(--accent); color: #fff; border: none; padding: 16px;
+    border-radius: 30px; font-size: 1.05rem; font-weight: 600; cursor: pointer;
+  }
+
+  /* Контакты */
+  .contacts { text-align: center; }
+  .contacts .btn { margin: 8px; }
+
+  footer { background: var(--dark); color: #bbb; text-align: center; padding: 24px; font-size: .9rem; }
+
+  @media (max-width: 600px) {
+    .btn.ghost { margin-left: 0; margin-top: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🏠 Квартира посуточно · Кореновск</div>
+  <a class="call" href="tel:+79001234567">+7 900 123-45-67</a>
+</header>
+
+<div class="hero">
+  <h1>Уютная квартира посуточно — как дома, только с видом на отдых</h1>
+  <p>Чисто, тихо, всё необходимое для жизни. Заселение за 5 минут, отчётные документы для командировочных.</p>
+  <div>
+    <a class="btn" href="#booking">Забронировать</a>
+    <a class="btn ghost" href="#photos">Посмотреть фото</a>
+  </div>
+</div>
+
+<section id="about">
+  <h2>Почему у нас удобно</h2>
+  <div class="features">
+    <div class="feature"><div class="icon">🧹</div><h3>Идеальная чистота</h3><p>Свежее бельё, полотенца, уборка перед каждым приездом.</p></div>
+    <div class="feature"><div class="icon">⏱️</div><h3>Заселение 24/7</h3><p>Заезжайте ночью или ранним утром — договоримся заранее.</p></div>
+    <div class="feature"><div class="icon">🧾</div><h3>Документы</h3><p>Чеки и отчётные документы для командированных.</p></div>
+    <div class="feature"><div class="icon">🚗</div><h3>Парковка и центр</h3><p>Бесплатное место во дворе, 5 минут до центра города.</p></div>
+  </div>
+</section>
+
+<section id="photos">
+  <h2>Фотографии квартиры</h2>
+  <div class="gallery">
+    <img src="photo1.jpg" alt="Гостиная">
+    <img src="photo2.jpg" alt="Спальня">
+    <img src="photo3.jpg" alt="Кухня">
+    <img src="photo4.jpg" alt="Санузел">
+  </div>
+  <p style="text-align:center; margin-top:14px; color:#888;">Замените файлы photo1–photo4.jpg на свои фото.</p>
+</section>
+
+<section class="pricing">
+  <h2>Цены</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Сутки</h3>
+      <div class="price">2 500 ₽</div>
+      <ul>
+        <li>До 2 гостей</li><li>Wi-Fi и ТВ</li><li>Постельное бельё</li>
+      </ul>
+      <a class="btn" href="#booking">Забронировать</a>
+    </div>
+    <div class="card popular">
+      <h3>Неделя</h3>
+      <div class="price">14 000 ₽</div>
+      <ul>
+        <li>Выгода 30%</li><li>Уборка в середине срока</li><li>Поздний выезд бесплатно</li>
+      </ul>
+      <a class="btn" href="#booking">Забронировать</a>
+    </div>
+    <div class="card">
+      <h3>Месяц</h3>
+      <div class="price">по запросу</div>
+      <ul>
+        <li>Долгосрочная аренда</li><li>Индивидуальные условия</li>
+      </ul>
+      <a class="btn" href="#booking">Уточнить</a>
+    </div>
+  </div>
+</section>
+
+<section class="booking" id="booking">
+  <h2 style="color:#fff">Забронировать квартиру</h2>
+  <form onsubmit="alert('Заявка отправлена! Я свяжусь с вами в ближайшее время.'); return false;">
+    <input type="text" placeholder="Ваше имя" required>
+    <input type="tel" placeholder="Телефон" required>
+    <input type="text" placeholder="Даты заезда и выезда">
+    <textarea rows="3" placeholder="Комментарий (количество гостей, пожелания)"></textarea>
+    <button type="submit">Отправить заявку</button>
+  </form>
+  <p style="text-align:center; margin-top:16px; color:#bbb;">
+    Или свяжитесь сразу: <a href="tel:+79001234567" style="color:#fff">+7 900 123-45-67</a> ·
+    <a href="https://wa.me/79001234567" style="color:#fff">WhatsApp</a> ·
+    <a href="https://t.me/username" style="color:#fff">Telegram</a>
+  </p>
+</section>
+
+<section class="contacts">
+  <h2>Как нас найти</h2>
+  <p>г. Кореновск, ул. Примерная, д. 1 (укажите свой адрес)</p>
+  <p>Отзывов нет — но есть честные цены и чистые полотенца 🙂</p>
+</section>
+
+<footer>© 2026 Квартира посуточно. Все права защищены.</footer>
+
+</body>
+</html>
